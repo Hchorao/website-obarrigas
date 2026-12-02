@@ -1,0 +1,16 @@
+// Cloudflare Workers com Static Assets — página do O Barrigas
+// Publicar: npx wrangler deploy   ·   Testar localmente: npx wrangler dev
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "website-obarrigas",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  "routes": [
+    { "pattern": "obarrigas.com", "custom_domain": true },
+    { "pattern": "www.obarrigas.com", "custom_domain": true }
+  ]
+}

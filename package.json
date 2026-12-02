@@ -1,0 +1,17 @@
+{
+  "name": "website-obarrigas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fotos": "node scripts/otimizar-fotos.mjs",
+    "video": "node scripts/otimizar-video.mjs",
+    "media": "npm run fotos && npm run video",
+    "dev": "wrangler dev",
+    "marca": "node scripts/gerar-marca.mjs",
+    "publicar": "wrangler deploy"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6",
+    "wrangler": "^4.170.0"
+  }
+}

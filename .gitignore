@@ -1,0 +1,18 @@
+# Originais pesados (fotos/vídeo tal como saem da câmara) — fazer backup à parte
+originais/*
+!originais/LEIA-ME.md
+!originais/fotos/
+originais/fotos/*/*
+!originais/fotos/*/.gitkeep
+!originais/video/
+originais/video/*
+!originais/video/.gitkeep
+
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cloudflare
+.wrangler/
+.dev.vars
